@@ -1,0 +1,121 @@
+.left-panel {
+  padding: 20px;
+  color: white;
+  background: linear-gradient(135deg, #c7a6d1, #aba8cf, #daaae5);
+  min-height: 100%;
+  overflow-y: auto;
+  border-radius: 15px;
+  box-shadow: 0px 4px 20px rgba(186, 134, 202, 0.5);
+  animation: slideIn 1s ease-in-out;
+}
+
+.title {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 15px;
+  text-align: center;
+  animation: pulse 2s infinite alternate;
+}
+
+/* Input + Button Box */
+.search-box {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.inp {
+  flex: 1;
+  border: none;
+  outline: none;
+  border-radius: 8px;
+  height: 40px;
+  padding: 0 12px;
+  background-color: #f8fafc;
+  color: black;
+  font-size: 15px;
+  transition: 0.3s ease-in-out;
+}
+
+.inp:focus {
+  box-shadow: 0px 0px 8px #bbabc5;
+  transform: scale(1.02);
+}
+
+.btn {
+  border: none;
+  outline: none;
+  border-radius: 8px;
+  width: 60px;
+  height: 40px;
+  background: linear-gradient(135deg, #d0c6d7, #7e8ca2);
+  color: rgb(15, 15, 113);
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: linear-gradient(135deg, #2563eb, #1e40af);
+  transform: scale(1.1);
+}
+
+/* Weather Card */
+.weather-card {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 15px;
+  border-radius: 12px;
+  backdrop-filter: blur(8px);
+  text-align: center;
+  animation: fadeIn 1.2s ease-in-out;
+}
+
+.weather-card h2 {
+  margin-bottom: 10px;
+  font-size: 22px;
+  color: #370c5a;
+}
+
+.weather-card .temp {
+  font-size: 30px;
+  font-weight: bold;
+  color: #104a63;
+}
+
+.error {
+  color: #f87171;
+  font-weight: bold;
+  margin-top: 20px;
+}
+
+/* Animations */
+@keyframes slideIn {
+  from {
+    transform: translateX(-50px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes pulse {
+  from {
+    color: #93c5fd;
+  }
+  to {
+    color: #facc15;
+  }
+}
